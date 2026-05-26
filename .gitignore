@@ -1,0 +1,3 @@
+*.png
+login_debug_*
+__pycache__/
